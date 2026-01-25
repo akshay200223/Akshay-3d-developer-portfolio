@@ -22,6 +22,9 @@ import {
     carrent,
     jobit,
     tripguide,
+    image_search,
+    todo_list,
+    form_validation,
     threejs,
 } from "../assets";
 
@@ -42,19 +45,19 @@ export const navLinks = [
 
 const services = [
     {
-        title: "Web Developer",
+        title: "Frontend Developer",
         icon: web,
     },
     {
-        title: "React Native Developer",
+        title: "React Developer",
         icon: mobile,
     },
     {
-        title: "Backend Developer",
+        title: "SQL Developer",
         icon: backend,
     },
     {
-        title: "Content Creator",
+        title: "Git & Developer Tools",
         icon: creator,
     },
 ];
@@ -116,55 +119,55 @@ const technologies = [
 
 const experiences = [
     {
-        title: "React.js Developer",
-        company_name: "Starbucks",
-        icon: starbucks,
+        title: "Frontend Developer",
+        company_name: "Personal Projects",
+        icon: web,
         iconBg: "#383E56",
-        date: "March 2020 - April 2021",
+        date: "Dec 2025 - Present",
         points: [
-            "Developing and maintaining web applications using React.js and other related technologies.",
-            "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-            "Implementing responsive design and ensuring cross-browser compatibility.",
-            "Participating in code reviews and providing constructive feedback to other developers.",
+            "Built multiple frontend web applications using JavaScript and React.js.",
+            "Developed projects including Image Search Engine, Image Generator, and Form Validation.",
+            "Designed responsive and user-friendly interfaces with clean UI.",
+            "Handled dynamic user interactions and improved debugging skills through real-world development.",
         ],
     },
     {
-        title: "React Native Developer",
-        company_name: "Tesla",
-        icon: tesla,
+        title: "React.js Developer",
+        company_name: "Learning & Practice",
+        icon: mobile,
         iconBg: "#E6DEDD",
-        date: "Jan 2021 - Feb 2022",
+        date: "Dec - 2024",
         points: [
-            "Developing and maintaining web applications using React.js and other related technologies.",
-            "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-            "Implementing responsive design and ensuring cross-browser compatibility.",
-            "Participating in code reviews and providing constructive feedback to other developers.",
+            "Worked with React.js fundamentals including components, props, and state.",
+            "Created reusable components and followed component-based architecture while building small applications.",
+            "Applied React concepts by developing projects like a Currency Converter and Rock Paper Scissor game.",
+            "Managed application logic and user interactions using React hooks and practiced debugging React applications.",
         ],
     },
     {
-        title: "Web Developer",
-        company_name: "Shopify",
+        title: "SQL Developer",
+        company_name: "Database Practice",
         icon: shopify,
         iconBg: "#383E56",
-        date: "Jan 2022 - Jan 2023",
+        date: "Feb - 2026",
         points: [
-            "Developing and maintaining web applications using React.js and other related technologies.",
-            "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-            "Implementing responsive design and ensuring cross-browser compatibility.",
-            "Participating in code reviews and providing constructive feedback to other developers.",
+            "Wrote SQL queries for data retrieval, insertion, updating, and deletion.",
+            "Worked with joins, subqueries, and SQL functions.",
+            "Designed and managed relational database tables.",
+            "Practiced query optimization and database fundamentals.",
         ],
     },
     {
-        title: "Full stack Developer",
-        company_name: "Meta",
+        title: "Git & Developer Tools",
+        company_name: "Development Workflow",
         icon: meta,
         iconBg: "#E6DEDD",
-        date: "Jan 2023 - Present",
+        date: "Dec - 2025",
         points: [
-            "Developing and maintaining web applications using React.js and other related technologies.",
-            "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-            "Implementing responsive design and ensuring cross-browser compatibility.",
-            "Participating in code reviews and providing constructive feedback to other developers.",
+            "Used Git and GitHub for version control and code management.",
+            "Created repositories and maintained clean commit history.",
+            "Worked with tools like VS Code, npm, and Vite for development.",
+            "Improved productivity using modern development tools.",
         ],
     },
 ];
@@ -198,58 +201,37 @@ const testimonials = [
 
 const projects = [
     {
-        name: "Car Rent",
+        name: "Image Search Engine",
         description:
-            "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+            "An image search engine that allows users to search and view images dynamically using an external API. Focused on API integration, responsive UI, and real-time results.",
         tags: [
             {
                 name: "react",
                 color: "blue-text-gradient",
             },
             {
-                name: "mongodb",
+                name: "api",
                 color: "green-text-gradient",
             },
             {
-                name: "tailwind",
+                name: "javascript",
                 color: "pink-text-gradient",
             },
         ],
-        image: carrent,
+        image: image_search,
         source_code_link: "https://github.com/",
     },
     {
-        name: "Job IT",
+        name: "To-Do List App",
         description:
-            "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
+            "A task management application that allows users to add, edit, delete, and mark tasks as completed. Built to understand state management and component-based design.",
         tags: [
             {
                 name: "react",
                 color: "blue-text-gradient",
             },
             {
-                name: "restapi",
-                color: "green-text-gradient",
-            },
-            {
-                name: "scss",
-                color: "pink-text-gradient",
-            },
-        ],
-        image: jobit,
-        source_code_link: "https://github.com/",
-    },
-    {
-        name: "Trip Guide",
-        description:
-            "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
-        tags: [
-            {
-                name: "nextjs",
-                color: "blue-text-gradient",
-            },
-            {
-                name: "supabase",
+                name: "javascript",
                 color: "green-text-gradient",
             },
             {
@@ -257,7 +239,28 @@ const projects = [
                 color: "pink-text-gradient",
             },
         ],
-        image: tripguide,
+        image: todo_list,
+        source_code_link: "https://github.com/",
+    },
+    {
+        name: "Form Validation",
+        description:
+            "A form validation project that validates user input in real-time using JavaScript and React, ensuring proper data handling and improved user experience.",
+        tags: [
+            {
+                name: "react",
+                color: "blue-text-gradient",
+            },
+            {
+                name: "javascript",
+                color: "green-text-gradient",
+            },
+            {
+                name: "validation",
+                color: "pink-text-gradient",
+            },
+        ],
+        image: form_validation,
         source_code_link: "https://github.com/",
     },
 ];

@@ -29,6 +29,9 @@ import tesla from "./company/tesla.png";
 import carrent from "./carrent.png";
 import jobit from "./jobit.png";
 import tripguide from "./tripguide.png";
+import image_search from "./image_search.png";
+import todo_list from "./todo_list.png";
+import form_validation from "./form_validation.png";
 
 export {
   logo,
@@ -59,4 +62,7 @@ export {
   carrent,
   jobit,
   tripguide,
+  image_search,
+  todo_list,
+  form_validation,
 };
